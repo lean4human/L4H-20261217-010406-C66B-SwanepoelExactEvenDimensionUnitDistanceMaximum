@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010406-C66B-SwanepoelExactEvenDimensionUnitDistanceMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3467a069a844f37655d7a356e7e2f075a001f18487ca2a7ce4ad7a8bc42059e6",
+      "source": {
+        "revision": "af91ef2d918cbbe31724b9d7a8b7d59d49e8ab4c",
+        "path": "README.md",
+        "sha256": "e243d2493ae8475b6c19e668bd9d2c8fddaed45c9e2cabcdfaebb9620f7e83a7",
+        "authors": [
+          "Konrad J. Swanepoel"
+        ],
+        "locator": "Corollary 2, printed p. 3 of arXiv version 1, with Theorem 1 and the optimization on even-dimensional Lenz configurations",
+        "prior_credit": "Swanepoel proves the exact formula through the structure of extremal Lenz configurations."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each even integer $d\\ge6$, let $p=d/2$ and let $r$ be the remainder of $n$ modulo $4p$. For all sufficiently large $n$ depending on $d$, $$ f_d(n)=\\begin{cases}t_p(n)+n-r & 0\\le r\\le p-1,\\\\ t_p(n)+n-p & p\\le r\\le 3p-1,\\\\ t_p(n)+n-2d+r & 3p\\le r\\le 4p-1.\\end{cases}$$",
+          "title": "Swanepoel’s exact maximum for unit distances in even dimensions from six onward",
+          "value": "The three remainder intervals determine the exact extremal value for each sufficiently large size."
+        },
+        "zh": {
+          "statement": "对每个偶整数 $d\\ge6$，令 $p=d/2$，并记 $r$ 为 $n$ 除以 $4p$ 的余数。当 $n$ 充分大且阈值可依赖于 $d$ 时，$$ f_d(n)=\\begin{cases}t_p(n)+n-r & 0\\le r\\le p-1,\\\\ t_p(n)+n-p & p\\le r\\le 3p-1,\\\\ t_p(n)+n-2d+r & 3p\\le r\\le 4p-1.\\end{cases}$$",
+          "title": "至少六维的偶数维空间中单位距离数的 Swanepoel 精确公式",
+          "value": "三个余数区间给出每个充分大点数的精确极值。"
+        }
+      }
+    }
+  }
 }
